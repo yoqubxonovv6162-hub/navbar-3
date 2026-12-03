@@ -1,0 +1,43 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+input {
+    width: 500px;
+    height: 40px;
+    border: 1px solid rgb(80, 78, 78);
+    padding: 5px;
+    border-radius: 5px;
+    display: block;
+    margin: 50px auto;
+}
+
+main section {
+    width: 300px;
+    height: auto;
+    border: 2px solid black;
+}
+
+main section img {
+    width: 100%;
+}
+
+#text {
+    display: none;
+    text-align: center;
+    color: rgb(36, 43, 164);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+    
